@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eng. Abdi Fatah Ibrahim | Premium Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Professional portfolio of Eng. Abdi Fatah Ibrahim. Frontend Developer, UI/UX Designer, Graphic Designer, and Basic Computer Trainer. Discover premium web engineering, creative visual identities, and interactive designs.">
+  <meta name="keywords" content="Eng. Abdi Fatah Ibrahim, Abdi Fatah, Portfolio, Frontend Developer, Graphic Designer, UI/UX Designer, Basic Computer Trainer, Somalia, Web Developer Portfolio">
+  <meta name="author" content="Eng. Abdi Fatah Ibrahim">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              primary: '#6366f1',   /* Indigo */
+              secondary: '#a855f7', /* Purple */
+              accent: '#ec4899',    /* Pink */
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-mesh-dark text-slate-200 antialiased overflow-x-hidden">
+
+  <!-- ==========================================
+       1. LOADING PRELOADER
+       ========================================== -->
+  <div id="preloader">
+    <div class="loader-logo font-extrabold tracking-wider">
+      <span>&lt;EFI /&gt;</span>
+    </div>
+    <div class="loader-bar-bg">
+      <div class="loader-bar"></div>
+    </div>
+    <div class="loader-text font-semibold uppercase tracking-widest">LOADING 0%</div>
+  </div>
+
+
+  <!-- ==========================================
+       SCROLL PROGRESS TRACKER
+       ========================================== -->
+  <div id="scroll-progress"></div>
+
+
+  <!-- ==========================================
+       CUSTOM CURSOR
+       ========================================== -->
+  <div class="custom-cursor-dot"></div>
+  <div class="custom-cursor-outline"></div>
+
+
+  <!-- ==========================================
+       2. STICKY GLASS NAVBAR
+       ========================================== -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        
+        <!-- Logo Brand -->
+        <a href="#home" class="text-2xl font-extrabold tracking-wider bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent transform hover:scale-105 transition-transform duration-300">
+          &lt;Abdi Fatah /&gt;
+        </a>
+        
+        <!-- Desktop Nav Items -->
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a href="#home" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Home</a>
+          <a href="#about" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">About</a>
+          <a href="#skills" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Skills</a>
+          <a href="#services" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Services</a>
+          <a href="#projects" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Projects</a>
+          <a href="#experience" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Experience</a>
+          <a href="#testimonials" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Testimonials</a>
+          <a href="#contact" class="nav-link text-sm font-medium hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors duration-300">Contact</a>
+        </nav>
+
+        <!-- Navbar Controls (Dark Mode Toggle & Hamburger) -->
+        <div class="flex items-center space-x-4">
+          <!-- Theme switch button -->
+          <button id="theme-toggle" class="p-2.5 rounded-xl glass border hover:border-indigo-500/40 hover:bg-indigo-500/10 transition-all duration-300 focus:outline-none" aria-label="Toggle Dark Mode">
+            <i class="fas fa-sun text-yellow-400 text-lg"></i>
+          </button>
+          
+          <!-- Mobile hamburger menu button -->
+          <button id="menu-toggle" class="lg:hidden p-2.5 rounded-xl glass border hover:bg-slate-800/10 dark:hover:bg-slate-200/10 transition-all duration-300 focus:outline-none" aria-label="Open Navigation Drawer">
+            <i class="fas fa-bars text-2xl text-slate-700 dark:text-slate-300"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden flex-col absolute top-full left-0 w-full glass border-b shadow-2xl py-6 px-4 space-y-4 transition-all duration-300">
+      <a href="#home" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Home</a>
+      <a href="#about" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">About</a>
+      <a href="#skills" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Skills</a>
+      <a href="#services" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Services</a>
+      <a href="#projects" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Projects</a>
+      <a href="#experience" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Experience</a>
+      <a href="#testimonials" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Testimonials</a>
+      <a href="#contact" class="text-lg font-medium px-4 py-2 hover:bg-indigo-500/10 hover:text-indigo-500 dark:hover:text-indigo-400 rounded-xl transition-all duration-300">Contact</a>
+    </div>
+  </header>
+
+
+  <!-- ==========================================
+       3. HERO SECTION
+       ========================================== -->
+  <section id="home" class="min-h-screen relative flex items-center justify-center pt-28 pb-16 overflow-hidden">
+    
+    <!-- Animated background shapes -->
+    <div class="absolute top-1/4 left-10 w-72 h-72 bg-indigo-500/10 dark:bg-indigo-500/5 rounded-full blur-3xl animate-float-shape-1 pointer-events-none"></div>
+    <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-pink-500/10 dark:bg-pink-500/5 rounded-full blur-3xl animate-float-shape-2 pointer-events-none"></div>
+    
+    <!-- Hero Grid Container -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Text Description Column -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left reveal reveal-left active">
+        
+        <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full glass border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 text-sm font-semibold tracking-wide shadow-md">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+          <span>Open for Freelance Work</span>
+        </div>
+        
+        <div class="space-y-3">
+          <h2 class="text-xl sm:text-2xl font-semibold text-slate-600 dark:text-slate-400">Hello, I'm</h2>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight">
+            <span class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent block sm:inline">Eng. Abdi Fatah Ibrahim</span>
+          </h1>
+          <h3 class="text-2xl sm:text-3xl font-bold h-12 flex items-center justify-center lg:justify-start text-slate-800 dark:text-slate-200">
+            <span id="typing-text" class="text-indigo-600 dark:text-indigo-400"></span>
+            <span class="typing-cursor">|</span>
+          </h3>
+        </div>
+        
+        <p class="text-slate-600 dark:text-slate-400 max-w-xl mx-auto lg:mx-0 text-base sm:text-lg leading-relaxed font-light">
+          Creative Frontend Developer passionate about building beautiful, modern, fast, and responsive websites. I enjoy designing professional user interfaces, creating visual identities, and helping students learn computer skills.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+          <a href="#contact" class="btn-ripple px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-semibold shadow-lg hover:shadow-indigo-500/20 transform hover:-translate-y-1 transition-all duration-300">
+            Hire Me
+          </a>
+          <a href="#projects" class="btn-ripple px-8 py-4 rounded-2xl glass border border-slate-300/40 dark:border-slate-800/80 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 font-semibold shadow-lg transform hover:-translate-y-1 transition-all duration-300">
+            View Projects
+          </a>
+          <a href="#" class="btn-ripple px-8 py-4 rounded-2xl border border-indigo-500/30 hover:border-indigo-500 hover:bg-indigo-500/10 text-indigo-500 dark:text-indigo-400 font-semibold shadow-lg transform hover:-translate-y-1 transition-all duration-300 flex items-center gap-2">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+
+        <!-- Social Icons Row -->
+        <div class="flex items-center justify-center lg:justify-start space-x-5 pt-8">
+          <span class="text-sm font-semibold tracking-wider text-slate-400 dark:text-slate-500 uppercase">Connect with me:</span>
+          <div class="flex space-x-3">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/60 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transform hover:-translate-y-1 transition-all duration-300" aria-label="GitHub Link">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/60 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transform hover:-translate-y-1 transition-all duration-300" aria-label="LinkedIn Link">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://facebook.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/60 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transform hover:-translate-y-1 transition-all duration-300" aria-label="Facebook Link">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://instagram.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/60 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transform hover:-translate-y-1 transition-all duration-300" aria-label="Instagram Link">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://x.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/60 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transform hover:-translate-y-1 transition-all duration-300" aria-label="Twitter Link">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Hero Profile Image Column -->
+      <div class="lg:col-span-5 flex justify-center relative reveal reveal-right active">
+        <div class="relative w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-3xl overflow-hidden glass border-2 border-indigo-500/20 shadow-2xl group">
+          <!-- Replace profile image here -->
+          <img src="./IMG-20230821-WA0002.jpg" alt="">
+            <defs>
+              <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2"/>
+                <stop offset="50%" stop-color="#a855f7" stop-opacity="0.1"/>
+                <stop offset="100%" stop-color="#ec4899" stop-opacity="0.15"/>
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#avatarGrad)"/>
+            <path d="M50 25c-8.3 0-15 6.7-15 15s6.7 15 15 15 15-6.7 15-15-6.7-15-15-15zm0 25c-19.3 0-35 11.2-35 25v5h70v-5c0-13.8-15.7-25-35-25z" opacity="0.6"/>
+          </svg>
+          <!-- Hover premium glow lines effect -->
+          <div class="absolute inset-0 bg-gradient-to-t from-indigo-500/40 via-purple-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+        </div>
+        
+        <!-- Floating shapes nearby -->
+        <div class="absolute -top-4 -left-4 w-12 h-12 glass border border-indigo-500/30 rounded-2xl flex items-center justify-center text-indigo-500 dark:text-indigo-400 shadow-md animate-bounce">
+          <i class="fas fa-code text-lg"></i>
+        </div>
+        <div class="absolute -bottom-4 -right-4 w-12 h-12 glass border border-pink-500/30 rounded-2xl flex items-center justify-center text-pink-500 dark:text-pink-400 shadow-md animate-pulse">
+          <i class="fas fa-palette text-lg"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       4. ABOUT ME
+       ========================================== -->
+  <section id="about" class="py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">About Me</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">Know Me More Personally</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Main About Layout Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Tabs & Details Card Column -->
+        <div class="lg:col-span-7 glass border rounded-3xl p-6 sm:p-8 shadow-xl reveal reveal-left">
+          
+          <!-- Tab headers -->
+          <div class="flex flex-wrap border-b border-slate-200/50 dark:border-slate-800/80 mb-6 gap-2">
+            <button class="about-tab active-tab pb-3 px-4 font-semibold text-indigo-500 dark:text-indigo-400 border-b-2 border-indigo-500 dark:border-indigo-400 text-sm sm:text-base focus:outline-none" data-tab="tab-bio">Biography</button>
+            <button class="about-tab pb-3 px-4 font-semibold text-slate-500 dark:text-slate-400 text-sm sm:text-base hover:text-indigo-500 dark:hover:text-indigo-400 focus:outline-none" data-tab="tab-mission">Mission</button>
+            <button class="about-tab pb-3 px-4 font-semibold text-slate-500 dark:text-slate-400 text-sm sm:text-base hover:text-indigo-500 dark:hover:text-indigo-400 focus:outline-none" data-tab="tab-vision">Vision</button>
+            <button class="about-tab pb-3 px-4 font-semibold text-slate-500 dark:text-slate-400 text-sm sm:text-base hover:text-indigo-500 dark:hover:text-indigo-400 focus:outline-none" data-tab="tab-edu">Education</button>
+          </div>
+
+          <!-- Tab Contents wrapper -->
+          <div class="space-y-4">
+            
+            <!-- Biography Tab Panel -->
+            <div id="tab-bio" class="tab-content space-y-4">
+              <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Creative Technologist & Educator</h3>
+              <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm sm:text-base font-light">
+                I am a highly motivated Frontend Developer, UI/UX Designer, Graphic Designer, and Basic Computer Trainer based in Somalia. With a strong blend of programming skills and artistic eye, I craft websites that are visually stunning and functionally sound.
+              </p>
+              <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm sm:text-base font-light">
+                Beyond my developer roles, I dedicate myself to mentoring and teaching students. Guiding beginners in learning Windows navigation, document processing with Word/Excel, presentation builds in PowerPoint, and standard internet usage forms a core part of my community work.
+              </p>
+            </div>
+
+            <!-- Mission Tab Panel -->
+            <div id="tab-mission" class="tab-content space-y-4 hidden">
+              <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">My Mission</h3>
+              <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm sm:text-base font-light">
+                To build high-performance web applications that connect people with information in the most intuitive, beautiful, and accessible way possible.
+              </p>
+              <ul class="space-y-2 text-slate-600 dark:text-slate-400 text-sm sm:text-base font-light">
+                <li class="flex items-center gap-2"><i class="fas fa-check-circle text-emerald-500"></i> Empowering businesses through premium custom solutions</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check-circle text-emerald-500"></i> Bridging digital divides in Somalia by sharing computer knowledge</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check-circle text-emerald-500"></i> Maintaining high quality code standards, accessibility and web speed</li>
+              </ul>
+            </div>
+
+            <!-- Vision Tab Panel -->
+            <div id="tab-vision" class="tab-content space-y-4 hidden">
+              <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">My Vision</h3>
+              <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm sm:text-base font-light">
+                To become a pioneering tech architect contributing to the digitalization of education and commerce across Somalia, building web frameworks that empower communities.
+              </p>
+              <ul class="space-y-2 text-slate-600 dark:text-slate-400 text-sm sm:text-base font-light">
+                <li class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Nurturing new generations of frontend designers and computer specialists</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Designing premium user interfaces that meet global specifications</li>
+              </ul>
+            </div>
+
+            <!-- Education Tab Panel -->
+            <div id="tab-edu" class="tab-content space-y-4 hidden">
+              <h3 class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Education & Training Background</h3>
+              <div class="space-y-4">
+                <div class="border-l-2 border-indigo-500 pl-4 space-y-1">
+                  <h4 class="text-base font-semibold text-slate-800 dark:text-slate-200">Bachelor of Computer Science / Engineering</h4>
+                  <p class="text-xs text-slate-500">Major in Software Engineering</p>
+                </div>
+                <div class="border-l-2 border-indigo-500 pl-4 space-y-1">
+                  <h4 class="text-base font-semibold text-slate-800 dark:text-slate-200">Advanced Web Development Certification</h4>
+                  <p class="text-xs text-slate-500">Focus on Modern JavaScript and Responsive Layout Design</p>
+                </div>
+                <div class="border-l-2 border-indigo-500 pl-4 space-y-1">
+                  <h4 class="text-base font-semibold text-slate-800 dark:text-slate-200">Professional UI/UX & Graphic Design Course</h4>
+                  <p class="text-xs text-slate-500">Interface prototyping, Wireframing, Illustrator, and Photoshop design architectures</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Statistics & Info Cards Column -->
+        <div class="lg:col-span-5 grid grid-cols-2 gap-4 sm:gap-6 reveal reveal-right">
+          
+          <!-- Stat 1 -->
+          <div class="glass border hover:border-indigo-500/30 rounded-3xl p-5 flex flex-col justify-between shadow-lg transform hover:-translate-y-1.5 transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center group-hover:bg-indigo-500 group-hover:text-white transition-colors duration-300">
+              <i class="fas fa-briefcase text-lg"></i>
+            </div>
+            <div class="mt-6">
+              <p class="stat-number text-3xl font-extrabold text-slate-800 dark:text-white" data-target="3">0+</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 font-medium">Years Experience</p>
+            </div>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="glass border hover:border-purple-500/30 rounded-3xl p-5 flex flex-col justify-between shadow-lg transform hover:-translate-y-1.5 transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-500 flex items-center justify-center group-hover:bg-purple-500 group-hover:text-white transition-colors duration-300">
+              <i class="fas fa-tasks text-lg"></i>
+            </div>
+            <div class="mt-6">
+              <p class="stat-number text-3xl font-extrabold text-slate-800 dark:text-white" data-target="24">0+</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 font-medium">Projects Completed</p>
+            </div>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="glass border hover:border-pink-500/30 rounded-3xl p-5 flex flex-col justify-between shadow-lg transform hover:-translate-y-1.5 transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-2xl bg-pink-500/10 text-pink-500 flex items-center justify-center group-hover:bg-pink-500 group-hover:text-white transition-colors duration-300">
+              <i class="fas fa-heart text-lg"></i>
+            </div>
+            <div class="mt-6">
+              <p class="stat-number text-3xl font-extrabold text-slate-800 dark:text-white" data-target="15">0+</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 font-medium">Happy Clients</p>
+            </div>
+          </div>
+
+          <!-- Stat 4 -->
+          <div class="glass border hover:border-emerald-500/30 rounded-3xl p-5 flex flex-col justify-between shadow-lg transform hover:-translate-y-1.5 transition-all duration-300 group">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center group-hover:bg-emerald-500 group-hover:text-white transition-colors duration-300">
+              <i class="fas fa-award text-lg"></i>
+            </div>
+            <div class="mt-6">
+              <p class="stat-number text-3xl font-extrabold text-slate-800 dark:text-white" data-target="12">0+</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 font-medium">Certificates Obtained</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       5. SKILLS SECTION
+       ========================================== -->
+  <section id="skills" class="py-24 relative bg-slate-900/10 dark:bg-slate-900/30 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">My Skills</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">Technical Core Expertise</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Skills Cards Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Category 1: Frontend Development -->
+        <div class="glass border hover:border-indigo-500/20 rounded-3xl p-6 shadow-xl flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-6">
+            <div class="flex items-center gap-3 border-b border-slate-200/50 dark:border-slate-800/80 pb-4">
+              <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center">
+                <i class="fas fa-laptop-code text-lg"></i>
+              </div>
+              <h3 class="font-bold text-lg text-slate-800 dark:text-white">Frontend Web</h3>
+            </div>
+            
+            <div class="space-y-4">
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">HTML5</span>
+                  <span class="text-indigo-500">95%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="95%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">CSS3</span>
+                  <span class="text-indigo-500">90%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="90%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">JavaScript (ES6)</span>
+                  <span class="text-indigo-500">85%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="85%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Tailwind CSS</span>
+                  <span class="text-indigo-500">92%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="92%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Responsive Design</span>
+                  <span class="text-indigo-500">95%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-indigo-500 to-indigo-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="95%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Graphic Design -->
+        <div class="glass border hover:border-purple-500/20 rounded-3xl p-6 shadow-xl flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-6">
+            <div class="flex items-center gap-3 border-b border-slate-200/50 dark:border-slate-800/80 pb-4">
+              <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-500 flex items-center justify-center">
+                <i class="fas fa-palette text-lg"></i>
+              </div>
+              <h3 class="font-bold text-lg text-slate-800 dark:text-white">Graphic Design</h3>
+            </div>
+            
+            <div class="space-y-4">
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Adobe Photoshop</span>
+                  <span class="text-purple-500">80%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-purple-500 to-purple-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="80%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Adobe Illustrator</span>
+                  <span class="text-purple-500">75%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-purple-500 to-purple-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="75%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Canva</span>
+                  <span class="text-purple-500">90%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-purple-500 to-purple-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="90%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Figma Assets</span>
+                  <span class="text-purple-500">85%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-purple-500 to-purple-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: UI/UX Design -->
+        <div class="glass border hover:border-pink-500/20 rounded-3xl p-6 shadow-xl flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-6">
+            <div class="flex items-center gap-3 border-b border-slate-200/50 dark:border-slate-800/80 pb-4">
+              <div class="w-10 h-10 rounded-xl bg-pink-500/10 text-pink-500 flex items-center justify-center">
+                <i class="fas fa-bezier-curve text-lg"></i>
+              </div>
+              <h3 class="font-bold text-lg text-slate-800 dark:text-white">UI/UX Design</h3>
+            </div>
+            
+            <div class="space-y-4">
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">UI Design</span>
+                  <span class="text-pink-500">88%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-pink-500 to-pink-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="88%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">UX Architectures</span>
+                  <span class="text-pink-500">80%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-pink-500 to-pink-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="80%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Wireframing</span>
+                  <span class="text-pink-500">85%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-pink-500 to-pink-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="85%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Prototyping</span>
+                  <span class="text-pink-500">83%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-pink-500 to-pink-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="83%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 4: Basic Computer -->
+        <div class="glass border hover:border-emerald-500/20 rounded-3xl p-6 shadow-xl flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-6">
+            <div class="flex items-center gap-3 border-b border-slate-200/50 dark:border-slate-800/80 pb-4">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
+                <i class="fas fa-graduation-cap text-lg"></i>
+              </div>
+              <h3 class="font-bold text-lg text-slate-800 dark:text-white">Computer Trainer</h3>
+            </div>
+            
+            <div class="space-y-4">
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Microsoft Word</span>
+                  <span class="text-emerald-500">95%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="95%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Microsoft Excel</span>
+                  <span class="text-emerald-500">85%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="85%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">PowerPoint</span>
+                  <span class="text-emerald-500">90%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="90%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Internet & Email</span>
+                  <span class="text-emerald-500">95%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="95%"></div>
+                </div>
+              </div>
+              <!-- Skill Row -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                  <span class="text-slate-600 dark:text-slate-400">Windows & Typing</span>
+                  <span class="text-emerald-500">92%</span>
+                </div>
+                <div class="w-full h-2 bg-slate-200/60 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="skill-bar-fill h-full bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-full transition-all duration-1000 ease-out" style="width: 0%;" data-width="92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       6. SERVICES SECTION
+       ========================================== -->
+  <section id="services" class="py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">My Services</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">What Value I Provide</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Services Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Service 1: Frontend Development -->
+        <div class="glass border hover:border-indigo-500/25 rounded-3xl p-6 sm:p-8 shadow-xl hover:shadow-indigo-500/5 transform hover:-translate-y-2 transition-all duration-300 group flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center group-hover:bg-indigo-500 group-hover:text-white transition-colors duration-500 shadow-md">
+              <i class="fas fa-code text-2xl animate-pulse"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white pt-2">Frontend Developer</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed font-light">
+              Designing premium, highly interactive frontend designs that yield extreme rendering speeds and pristine animations.
+            </p>
+          </div>
+          <ul class="mt-6 space-y-2 text-xs font-semibold text-slate-600 dark:text-slate-400 border-t border-slate-200/50 dark:border-slate-800/80 pt-4">
+            <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-500 text-xxs"></i> Responsive Websites</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-500 text-xxs"></i> High Converting Landing Pages</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-indigo-500 text-xxs"></i> Custom Performance Apps</li>
+          </ul>
+        </div>
+
+        <!-- Service 2: Graphic Design -->
+        <div class="glass border hover:border-purple-500/25 rounded-3xl p-6 sm:p-8 shadow-xl hover:shadow-purple-500/5 transform hover:-translate-y-2 transition-all duration-300 group flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-purple-500/10 text-purple-500 flex items-center justify-center group-hover:bg-purple-500 group-hover:text-white transition-colors duration-500 shadow-md">
+              <i class="fas fa-paint-brush text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white pt-2">Graphic Designer</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed font-light">
+              Crafting premium visual layouts that define visual footprints and establish corporate branding directions.
+            </p>
+          </div>
+          <ul class="mt-6 space-y-2 text-xs font-semibold text-slate-600 dark:text-slate-400 border-t border-slate-200/50 dark:border-slate-800/80 pt-4">
+            <li class="flex items-center gap-2"><i class="fas fa-check text-purple-500 text-xxs"></i> Logo Design & Guidelines</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-purple-500 text-xxs"></i> Premium Posters & Print</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-purple-500 text-xxs"></i> Custom Social Media Assets</li>
+          </ul>
+        </div>
+
+        <!-- Service 3: UI/UX Design -->
+        <div class="glass border hover:border-pink-500/25 rounded-3xl p-6 sm:p-8 shadow-xl hover:shadow-pink-500/5 transform hover:-translate-y-2 transition-all duration-300 group flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-pink-500/10 text-pink-500 flex items-center justify-center group-hover:bg-pink-500 group-hover:text-white transition-colors duration-500 shadow-md">
+              <i class="fas fa-window-restore text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white pt-2">UI/UX Designer</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed font-light">
+              Mapping complex product structures into clean, wireframed digital systems with high visual conversions.
+            </p>
+          </div>
+          <ul class="mt-6 space-y-2 text-xs font-semibold text-slate-600 dark:text-slate-400 border-t border-slate-200/50 dark:border-slate-800/80 pt-4">
+            <li class="flex items-center gap-2"><i class="fas fa-check text-pink-500 text-xxs"></i> Dashboard Design</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-pink-500 text-xxs"></i> Custom Website Redesign</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-pink-500 text-xxs"></i> High Fidelity Prototyping</li>
+          </ul>
+        </div>
+
+        <!-- Service 4: Basic Computer Training -->
+        <div class="glass border hover:border-emerald-500/25 rounded-3xl p-6 sm:p-8 shadow-xl hover:shadow-emerald-500/5 transform hover:-translate-y-2 transition-all duration-300 group flex flex-col justify-between reveal reveal-scale">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center group-hover:bg-emerald-500 group-hover:text-white transition-colors duration-500 shadow-md">
+              <i class="fas fa-chalkboard-teacher text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white pt-2">Computer Trainer</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed font-light">
+              Empowering beginners with solid software knowledge, guiding them to operate Windows, write files, and parse data.
+            </p>
+          </div>
+          <ul class="mt-6 space-y-2 text-xs font-semibold text-slate-600 dark:text-slate-400 border-t border-slate-200/50 dark:border-slate-800/80 pt-4">
+            <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-500 text-xxs"></i> MS Word & Excel Auditing</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-500 text-xxs"></i> Dynamic PowerPoint Slides</li>
+            <li class="flex items-center gap-2"><i class="fas fa-check text-emerald-500 text-xxs"></i> Web Search & Security training</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       7. PORTFOLIO PROJECTS
+       ========================================== -->
+  <section id="projects" class="py-24 relative bg-slate-900/10 dark:bg-slate-900/30 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">My Portfolio</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">Recent Work & Creative Designs</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Filter Buttons wrapper -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal">
+        <button class="filter-btn px-6 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 bg-indigo-500 text-white shadow-md focus:outline-none" data-filter="all">All Projects</button>
+        <button class="filter-btn px-6 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 focus:outline-none" data-filter="frontend">Frontend</button>
+        <button class="filter-btn px-6 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 focus:outline-none" data-filter="graphic">Graphic Design</button>
+        <button class="filter-btn px-6 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 focus:outline-none" data-filter="uiux">UI/UX</button>
+      </div>
+
+      <!-- Portfolio Grid Items -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 min-h-[400px]">
+        
+        <!-- Project 1: Frontend -->
+        <div class="project-card glass border hover:border-indigo-500/20 rounded-3xl overflow-hidden shadow-xl group reveal reveal-scale" 
+             data-category="frontend" 
+             data-technologies="HTML5, Tailwind CSS, JavaScript (ES6), REST API"
+             data-description="A premium corporate website dashboard interface displaying metrics tables, charts, darkmode configurations, and server monitoring widgets."
+             data-demo-url="https://demo.example.com"
+             data-github-url="https://github.com/example/dashboard">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <!-- Replace project image -->
+            <svg class="w-full h-full text-slate-400/20" viewBox="0 0 100 60" fill="currentColor">
+              <rect width="100%" height="100%" fill="#1e1b4b"/>
+              <path d="M10 15h80v35H10z" fill="#0f172a"/>
+              <circle cx="15" cy="20" r="1.5" fill="#ef4444"/>
+              <circle cx="20" cy="20" r="1.5" fill="#f59e0b"/>
+              <circle cx="25" cy="20" r="1.5" fill="#10b981"/>
+              <path d="M35 30h30v2H35zm0 6h20v2H35z" fill="#4338ca"/>
+            </svg>
+            <div class="absolute inset-0 bg-indigo-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#" class="view-project-details w-12 h-12 rounded-xl bg-white text-indigo-900 flex items-center justify-center font-bold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:scale-110" aria-label="View Project Details">
+                <i class="fas fa-eye text-lg"></i>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-bold text-indigo-500 dark:text-indigo-400 uppercase tracking-widest">Frontend Web</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white group-hover:text-indigo-500 dark:group-hover:text-indigo-400 transition-colors duration-300">Corporate Metric Panel</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 font-light line-clamp-2">
+              Highly customizable administrative board with interactive visual metrics.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 2: Graphic Design -->
+        <div class="project-card glass border hover:border-purple-500/20 rounded-3xl overflow-hidden shadow-xl group reveal reveal-scale" 
+             data-category="graphic" 
+             data-technologies="Adobe Illustrator, Photoshop, Color Grading"
+             data-description="A minimalist branding layout including logo typography configurations, letterheads, brand asset maps, and packaging layout mockups."
+             data-demo-url="#"
+             data-github-url="#">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <!-- Replace project image -->
+            <svg class="w-full h-full text-slate-400/20" viewBox="0 0 100 60" fill="currentColor">
+              <rect width="100%" height="100%" fill="#311042"/>
+              <circle cx="50" cy="30" r="15" fill="none" stroke="#a855f7" stroke-width="2"/>
+              <path d="M42 30h16M50 22v16" stroke="#ec4899" stroke-width="1.5"/>
+            </svg>
+            <div class="absolute inset-0 bg-purple-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#" class="view-project-details w-12 h-12 rounded-xl bg-white text-purple-900 flex items-center justify-center font-bold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:scale-110" aria-label="View Project Details">
+                <i class="fas fa-eye text-lg"></i>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-bold text-purple-500 dark:text-purple-400 uppercase tracking-widest">Graphic Design</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white group-hover:text-purple-500 dark:group-hover:text-purple-400 transition-colors duration-300">Modern Identity Logo</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 font-light line-clamp-2">
+              Branding guideline sheets designed for a contemporary logistics operator.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 3: UI/UX -->
+        <div class="project-card glass border hover:border-pink-500/20 rounded-3xl overflow-hidden shadow-xl group reveal reveal-scale" 
+             data-category="uiux" 
+             data-technologies="Figma, Wireframing, User Testing"
+             data-description="Mobile application wireframing designed for educational enrollment tracking. Features screen transitions, components systems, and user behavior flows."
+             data-demo-url="https://figma.com/file/example"
+             data-github-url="#">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <!-- Replace project image -->
+            <svg class="w-full h-full text-slate-400/20" viewBox="0 0 100 60" fill="currentColor">
+              <rect width="100%" height="100%" fill="#4c0519"/>
+              <rect x="35" y="10" width="30" height="40" rx="3" fill="#0f172a"/>
+              <circle cx="50" cy="15" r="2" fill="#ec4899"/>
+              <path d="M40 24h20v2H40zm0 6h20v10H40z" fill="#9d174d"/>
+            </svg>
+            <div class="absolute inset-0 bg-pink-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#" class="view-project-details w-12 h-12 rounded-xl bg-white text-pink-900 flex items-center justify-center font-bold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:scale-110" aria-label="View Project Details">
+                <i class="fas fa-eye text-lg"></i>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-bold text-pink-500 dark:text-pink-400 uppercase tracking-widest">UI/UX Design</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white group-hover:text-pink-500 dark:group-hover:text-pink-400 transition-colors duration-300">Academy Mobile Prototype</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 font-light line-clamp-2">
+              Enrollment management application mapping complex user interactions.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 4: Frontend -->
+        <div class="project-card glass border hover:border-indigo-500/20 rounded-3xl overflow-hidden shadow-xl group reveal reveal-scale" 
+             data-category="frontend" 
+             data-technologies="HTML5, Vanilla JS, CSS3, Google Maps API"
+             data-description="A fast loading landing page architecture featuring interactive tables, CSS scroll reveals, lazy loading images, and maps embeddings."
+             data-demo-url="https://demo.example.com"
+             data-github-url="https://github.com/example/travel">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <!-- Replace project image -->
+            <svg class="w-full h-full text-slate-400/20" viewBox="0 0 100 60" fill="currentColor">
+              <rect width="100%" height="100%" fill="#064e3b"/>
+              <path d="M10 45l20-20 20 20 20-30 20 30z" fill="#0f172a"/>
+              <circle cx="75" cy="20" r="5" fill="#fbbf24"/>
+            </svg>
+            <div class="absolute inset-0 bg-indigo-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#" class="view-project-details w-12 h-12 rounded-xl bg-white text-indigo-900 flex items-center justify-center font-bold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:scale-110" aria-label="View Project Details">
+                <i class="fas fa-eye text-lg"></i>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-bold text-indigo-500 dark:text-indigo-400 uppercase tracking-widest">Frontend Web</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white group-hover:text-indigo-500 dark:group-hover:text-indigo-400 transition-colors duration-300">Somalia Tourism Interface</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 font-light line-clamp-2">
+              Premium visual landing site built to present national heritage landmarks.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 5: Graphic Design -->
+        <div class="project-card glass border hover:border-purple-500/20 rounded-3xl overflow-hidden shadow-xl group reveal reveal-scale" 
+             data-category="graphic" 
+             data-technologies="Adobe Photoshop, Digital Painting"
+             data-description="High visual-impact marketing layouts styled with glowing filters, neon contrast gradients, and typography layers for corporate social feeds."
+             data-demo-url="#"
+             data-github-url="#">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <!-- Replace project image -->
+            <svg class="w-full h-full text-slate-400/20" viewBox="0 0 100 60" fill="currentColor">
+              <rect width="100%" height="100%" fill="#701a75"/>
+              <path d="M10 50c30-20 50 10 80-10" fill="none" stroke="#f472b6" stroke-width="3"/>
+            </svg>
+            <div class="absolute inset-0 bg-purple-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#" class="view-project-details w-12 h-12 rounded-xl bg-white text-purple-900 flex items-center justify-center font-bold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:scale-110" aria-label="View Project Details">
+                <i class="fas fa-eye text-lg"></i>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-bold text-purple-500 dark:text-purple-400 uppercase tracking-widest">Graphic Design</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white group-hover:text-purple-500 dark:group-hover:text-purple-400 transition-colors duration-300">Tech Summit Poster</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 font-light line-clamp-2">
+              Promotional banner design layout using geometric neon elements.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 6: UI/UX -->
+        <div class="project-card glass border hover:border-pink-500/20 rounded-3xl overflow-hidden shadow-xl group reveal reveal-scale" 
+             data-category="uiux" 
+             data-technologies="Figma Components, Design Tokens"
+             data-description="A clean redesign interface of an administrative portal mapping out students databases, grading metrics, and certificates processing logs."
+             data-demo-url="https://figma.com/file/example"
+             data-github-url="#">
+          <div class="relative overflow-hidden aspect-video bg-slate-950">
+            <!-- Replace project image -->
+            <svg class="w-full h-full text-slate-400/20" viewBox="0 0 100 60" fill="currentColor">
+              <rect width="100%" height="100%" fill="#581c87"/>
+              <path d="M15 15h30v30H15zm40 0h30v12H55zm0 18h30v12H55z" fill="#0f172a"/>
+            </svg>
+            <div class="absolute inset-0 bg-pink-900/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
+              <a href="#" class="view-project-details w-12 h-12 rounded-xl bg-white text-pink-900 flex items-center justify-center font-bold shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300 hover:scale-110" aria-label="View Project Details">
+                <i class="fas fa-eye text-lg"></i>
+              </a>
+            </div>
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-bold text-pink-500 dark:text-pink-400 uppercase tracking-widest">UI/UX Design</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white group-hover:text-pink-500 dark:group-hover:text-pink-400 transition-colors duration-300">University Portal Redesign</h3>
+            <p class="text-sm text-slate-500 dark:text-slate-400 font-light line-clamp-2">
+              Interface refresh focusing on user navigation architectures.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       8. EXPERIENCE TIMELINE
+       ========================================== -->
+  <section id="experience" class="py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">My Journey</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">Experience Timeline</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Timeline Wrapper -->
+      <div class="relative border-l-2 border-indigo-500/30 dark:border-indigo-500/20 md:border-l-0 md:mx-auto md:max-w-4xl space-y-12">
+        
+        <!-- Center vertical line guide for desktop screens -->
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-indigo-500/30 dark:bg-indigo-500/20 transform -translate-x-1/2"></div>
+        
+        <!-- Timeline Item 1: 2023 -->
+        <div class="timeline-item timeline-item-left relative pl-8 md:pl-0 md:w-1/2 md:ml-0 md:mr-auto md:pr-10 text-left reveal reveal-left">
+          <div class="glass border hover:border-indigo-500/30 rounded-3xl p-6 sm:p-8 shadow-xl relative transition-transform duration-300 hover:scale-102">
+            <span class="inline-block px-3 py-1 text-xs font-bold bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 rounded-full mb-3">2023</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white">Frontend Developer</h3>
+            <h4 class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-1">Creative Agency Somalia</h4>
+            <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm leading-relaxed font-light">
+              Spearheaded UI builds for custom client websites, crafting interactive landing pages, optimizing page speeds, and configuring cross-browser responsiveness.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2: 2024 -->
+        <div class="timeline-item timeline-item-right relative pl-8 md:pl-0 md:w-1/2 md:ml-auto md:mr-0 md:pl-10 text-left reveal reveal-right">
+          <div class="glass border hover:border-purple-500/30 rounded-3xl p-6 sm:p-8 shadow-xl relative transition-transform duration-300 hover:scale-102">
+            <span class="inline-block px-3 py-1 text-xs font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20 rounded-full mb-3">2024</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white">Graphic Designer</h3>
+            <h4 class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-1">Creative Hub & Agency</h4>
+            <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm leading-relaxed font-light">
+              Crafted complex brand visual identities, marketing vectors, promotional posters, and social media media bundles utilizing Photoshop and Illustrator.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3: 2025 -->
+        <div class="timeline-item timeline-item-left relative pl-8 md:pl-0 md:w-1/2 md:ml-0 md:mr-auto md:pr-10 text-left reveal reveal-left">
+          <div class="glass border hover:border-pink-500/30 rounded-3xl p-6 sm:p-8 shadow-xl relative transition-transform duration-300 hover:scale-102">
+            <span class="inline-block px-3 py-1 text-xs font-bold bg-pink-500/10 text-pink-600 dark:text-pink-400 border border-pink-500/20 rounded-full mb-3">2025</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white">UI/UX Designer</h3>
+            <h4 class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-1">Tech Solutions Lab</h4>
+            <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm leading-relaxed font-light">
+              Mapped product structures, generated functional wireframe flows, and produced interactive prototypes in Figma for desktop dashboards and mobile systems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4: Current -->
+        <div class="timeline-item timeline-item-right relative pl-8 md:pl-0 md:w-1/2 md:ml-auto md:mr-0 md:pl-10 text-left reveal reveal-right">
+          <div class="glass border hover:border-emerald-500/30 rounded-3xl p-6 sm:p-8 shadow-xl relative transition-transform duration-300 hover:scale-102">
+            <span class="inline-block px-3 py-1 text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-400/20 rounded-full mb-3">Current</span>
+            <h3 class="text-xl font-bold text-slate-800 dark:text-white">Freelancer</h3>
+            <h4 class="text-sm font-semibold text-slate-500 dark:text-slate-400 mt-1">Independent Tech & Design Consultant</h4>
+            <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm leading-relaxed font-light">
+              Providing freelance web coding services and graphic branding consultation for global operations. Actively hosting training classrooms for computer courses.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       9. TESTIMONIALS SECTION
+       ========================================== -->
+  <section id="testimonials" class="py-24 relative bg-slate-900/10 dark:bg-slate-900/30 overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">Testimonials</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">Client Feedback</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Testimonial Slider Outer wrapper -->
+      <div class="relative overflow-hidden glass border rounded-3xl p-6 sm:p-10 shadow-xl reveal reveal-scale">
+        
+        <div class="testimonial-track">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide flex flex-col items-center text-center space-y-6 px-4">
+            <!-- Replace client photo -->
+            <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-indigo-500/30 bg-slate-800 relative">
+              <svg class="absolute inset-0 w-full h-full text-slate-500" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+              </svg>
+            </div>
+            
+            <!-- Stars -->
+            <div class="flex items-center justify-center space-x-1 text-amber-400">
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+            </div>
+            
+            <p class="text-slate-600 dark:text-slate-300 italic text-base sm:text-lg max-w-2xl font-light leading-relaxed">
+              "Abdi Fatah built our agency landing page from scratch. The code speed was lightning fast, and his UI styling for the layouts was extremely premium. Highly recommended!"
+            </p>
+            
+            <div>
+              <h4 class="font-bold text-slate-800 dark:text-white text-base">Ahmed Mohamed</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Founder, Mogadishu Tech Hub</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide flex flex-col items-center text-center space-y-6 px-4">
+            <!-- Replace client photo -->
+            <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-indigo-500/30 bg-slate-800 relative">
+              <svg class="absolute inset-0 w-full h-full text-slate-500" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+              </svg>
+            </div>
+            
+            <!-- Stars -->
+            <div class="flex items-center justify-center space-x-1 text-amber-400">
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+            </div>
+            
+            <p class="text-slate-600 dark:text-slate-300 italic text-base sm:text-lg max-w-2xl font-light leading-relaxed">
+              "Working with Abdi Fatah on our company rebranding was a delight. He created beautiful logo guidelines and posters that immediately elevated our presence."
+            </p>
+            
+            <div>
+              <h4 class="font-bold text-slate-800 dark:text-white text-base">Faduma Ali</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Creative Lead, Horn Creative Agency</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide flex flex-col items-center text-center space-y-6 px-4">
+            <!-- Replace client photo -->
+            <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-indigo-500/30 bg-slate-800 relative">
+              <svg class="absolute inset-0 w-full h-full text-slate-500" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+              </svg>
+            </div>
+            
+            <!-- Stars -->
+            <div class="flex items-center justify-center space-x-1 text-amber-400">
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star text-sm"></i>
+              <i class="fas fa-star-5 text-sm opacity-50"></i>
+            </div>
+            
+            <p class="text-slate-600 dark:text-slate-300 italic text-base sm:text-lg max-w-2xl font-light leading-relaxed">
+              "Abdi Fatah hosted a basic computer training for our student group. His teaching method on Word, Excel, and PowerPoint was incredibly structured. Excellent trainer!"
+            </p>
+            
+            <div>
+              <h4 class="font-bold text-slate-800 dark:text-white text-base">Mohamed Hassan</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Head Master, Mogadishu Academy</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slider Controls Navigation -->
+        <div class="absolute top-1/2 left-4 -translate-y-1/2 z-20 hidden sm:block">
+          <button id="prev-testimonial" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/80 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 text-slate-700 dark:text-slate-300 flex items-center justify-center shadow-lg transition-transform active:scale-95" aria-label="Previous Testimonial">
+            <i class="fas fa-chevron-left text-sm"></i>
+          </button>
+        </div>
+        <div class="absolute top-1/2 right-4 -translate-y-1/2 z-20 hidden sm:block">
+          <button id="next-testimonial" class="w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/80 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 text-slate-700 dark:text-slate-300 flex items-center justify-center shadow-lg transition-transform active:scale-95" aria-label="Next Testimonial">
+            <i class="fas fa-chevron-right text-sm"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       10. CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="py-24 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <h2 class="text-indigo-500 dark:text-indigo-400 text-sm font-bold uppercase tracking-widest mb-2">Contact</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-800 dark:text-white">Get In Touch With Me</p>
+        <div class="h-1 w-16 bg-gradient-to-r from-indigo-500 to-purple-600 mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <!-- Main Contact Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Contact Cards Column -->
+        <div class="lg:col-span-5 space-y-6 reveal reveal-left">
+          
+          <!-- Card 1: Phone -->
+          <div class="glass border hover:border-indigo-500/20 rounded-3xl p-6 shadow-lg flex items-center gap-5 transition-transform duration-300 hover:scale-102">
+            <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center flex-shrink-0 shadow-md">
+              <i class="fas fa-phone-alt text-lg"></i>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Call Me</p>
+              <a href="tel:+252XXXXXXXXX" class="text-base sm:text-lg font-bold text-slate-800 dark:text-white hover:text-indigo-500 transition-colors mt-0.5 block">+252 XXX XXX XXX</a>
+            </div>
+          </div>
+
+          <!-- Card 2: Email -->
+          <div class="glass border hover:border-purple-500/20 rounded-3xl p-6 shadow-lg flex items-center gap-5 transition-transform duration-300 hover:scale-102">
+            <div class="w-12 h-12 rounded-2xl bg-purple-500/10 text-purple-500 flex items-center justify-center flex-shrink-0 shadow-md">
+              <i class="fas fa-envelope text-lg"></i>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Email Me</p>
+              <a href="mailto:example@email.com" class="text-base sm:text-lg font-bold text-slate-800 dark:text-white hover:text-purple-500 transition-colors mt-0.5 block">example@email.com</a>
+            </div>
+          </div>
+
+          <!-- Card 3: Address -->
+          <div class="glass border hover:border-pink-500/20 rounded-3xl p-6 shadow-lg flex items-center gap-5 transition-transform duration-300 hover:scale-102">
+            <div class="w-12 h-12 rounded-2xl bg-pink-500/10 text-pink-500 flex items-center justify-center flex-shrink-0 shadow-md">
+              <i class="fas fa-map-marker-alt text-lg"></i>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Location</p>
+              <p class="text-base sm:text-lg font-bold text-slate-800 dark:text-white mt-0.5">Somalia</p>
+            </div>
+          </div>
+
+          <!-- Maps Embed Card -->
+          <div class="glass border rounded-3xl p-4 shadow-lg overflow-hidden relative aspect-[16/9] w-full">
+            <!-- Replace Google Map -->
+            <div class="absolute inset-0 bg-slate-900/10 flex flex-col items-center justify-center p-4 text-center">
+              <i class="fas fa-map-marked-alt text-4xl text-indigo-500/60 mb-2"></i>
+              <p class="text-xs text-slate-600 dark:text-slate-400 font-semibold uppercase tracking-wider">Map Placeholder</p>
+              <p class="text-xxs text-slate-500 mt-1">Mogadishu, Somalia</p>
+            </div>
+            <iframe src="about:blank" class="absolute inset-0 w-full h-full border-none opacity-0" title="Map frame"></iframe>
+          </div>
+
+        </div>
+
+        <!-- Contact Form Column -->
+        <div class="lg:col-span-7 glass border rounded-3xl p-6 sm:p-8 shadow-xl reveal reveal-right">
+          
+          <h3 class="text-2xl font-bold text-slate-800 dark:text-white mb-6">Send Me A Message</h3>
+          
+          <form id="contact-form" class="space-y-4">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="space-y-1.5">
+                <label for="form-name" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Full Name</label>
+                <input type="text" id="form-name" placeholder="John Doe" class="form-input w-full px-4 py-3 rounded-xl text-sm focus:outline-none" required>
+              </div>
+              <div class="space-y-1.5">
+                <label for="form-email" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Email Address</label>
+                <input type="email" id="form-email" placeholder="john@example.com" class="form-input w-full px-4 py-3 rounded-xl text-sm focus:outline-none" required>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="form-subject" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Subject</label>
+              <input type="text" id="form-subject" placeholder="Project Discussion" class="form-input w-full px-4 py-3 rounded-xl text-sm focus:outline-none" required>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="form-message" class="text-xs font-semibold text-slate-500 dark:text-slate-400">Message</label>
+              <textarea id="form-message" rows="5" placeholder="Write your message here..." class="form-input w-full px-4 py-3 rounded-xl text-sm focus:outline-none" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-ripple w-full py-4 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-semibold shadow-lg hover:shadow-indigo-500/25 transform active:scale-98 transition-all duration-300 flex items-center justify-center gap-2">
+              <i class="fas fa-paper-plane text-sm"></i> Send Message
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       11. FOOTER
+       ========================================== -->
+  <footer class="glass border-t border-slate-200/50 dark:border-slate-800/80 pt-16 pb-8 relative z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Top footer -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-slate-200/50 dark:border-slate-800/60">
+        
+        <!-- Column 1: Info -->
+        <div class="md:col-span-5 space-y-4">
+          <a href="#home" class="text-2xl font-extrabold tracking-wider bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 bg-clip-text text-transparent">
+            &lt;Abdi Fatah /&gt;
+          </a>
+          <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed font-light max-w-sm">
+            Providing high-end web services, user interfaces design, and tech classes mentoring students on fundamental computer skills.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="md:col-span-3 space-y-4">
+          <h4 class="text-slate-800 dark:text-white font-bold text-sm uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <li><a href="#home" class="hover:text-indigo-500 transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-indigo-500 transition-colors">About</a></li>
+            <li><a href="#skills" class="hover:text-indigo-500 transition-colors">Skills</a></li>
+            <li><a href="#projects" class="hover:text-indigo-500 transition-colors">Projects</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Services Links -->
+        <div class="md:col-span-4 space-y-4">
+          <h4 class="text-slate-800 dark:text-white font-bold text-sm uppercase tracking-wider">Services</h4>
+          <ul class="space-y-2 text-xs font-semibold text-slate-500 dark:text-slate-400">
+            <li><a href="#services" class="hover:text-indigo-500 transition-colors">Web Frontend Developer</a></li>
+            <li><a href="#services" class="hover:text-indigo-500 transition-colors">Creative Graphic Designer</a></li>
+            <li><a href="#services" class="hover:text-indigo-500 transition-colors">UI/UX Interface Prototyping</a></li>
+            <li><a href="#services" class="hover:text-indigo-500 transition-colors">Basic Computer Training</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom footer -->
+      <div class="flex flex-col sm:flex-row items-center justify-between pt-8 gap-4 text-center sm:text-left">
+        <p class="text-slate-500 dark:text-slate-500 text-xs font-medium">
+          &copy; 2026 Eng. Abdi Fatah Ibrahim. All Rights Reserved.
+        </p>
+        
+        <!-- Social Icons Footer -->
+        <div class="flex space-x-3">
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg glass border border-slate-300/30 dark:border-slate-800/80 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-300" aria-label="GitHub Link">
+            <i class="fab fa-github text-xs"></i>
+          </a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg glass border border-slate-300/30 dark:border-slate-800/80 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-300" aria-label="LinkedIn Link">
+            <i class="fab fa-linkedin-in text-xs"></i>
+          </a>
+          <a href="https://facebook.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg glass border border-slate-300/30 dark:border-slate-800/80 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-300" aria-label="Facebook Link">
+            <i class="fab fa-facebook-f text-xs"></i>
+          </a>
+          <a href="https://instagram.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg glass border border-slate-300/30 dark:border-slate-800/80 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-300" aria-label="Instagram Link">
+            <i class="fab fa-instagram text-xs"></i>
+          </a>
+          <a href="https://x.com/yourusername" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg glass border border-slate-300/30 dark:border-slate-800/80 flex items-center justify-center text-slate-500 dark:text-slate-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-500/40 transition-all duration-300" aria-label="Twitter Link">
+            <i class="fab fa-twitter text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ==========================================
+       BACK TO TOP BUTTON
+       ========================================== -->
+  <a href="#home" id="back-to-top" class="fixed bottom-5 left-5 w-12 h-12 rounded-2xl glass border border-indigo-500/30 text-indigo-500 dark:text-indigo-400 flex items-center justify-center shadow-2xl transform translate-y-6 opacity-0 pointer-events-none transition-all duration-300 hover:bg-indigo-500 hover:text-white dark:hover:bg-indigo-600 focus:outline-none z-30" aria-label="Back to Top">
+    <i class="fas fa-chevron-up text-lg"></i>
+  </a>
+
+
+  <!-- ==========================================
+       PORTFOLIO LIGHTBOX MODAL DIALOG
+       ========================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="glass border max-w-3xl w-full rounded-3xl shadow-2xl overflow-hidden relative flex flex-col md:flex-row max-h-[90vh] md:max-h-[80vh]">
+      
+      <!-- Close button -->
+      <button id="modal-close" class="absolute top-4 right-4 w-10 h-10 rounded-xl glass border border-slate-300/30 dark:border-slate-800/80 flex items-center justify-center text-slate-700 dark:text-slate-300 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 transition-all active:scale-90 z-10" aria-label="Close Project Modal">
+        <i class="fas fa-times text-lg"></i>
+      </button>
+
+      <!-- Modal Image Column -->
+      <div class="md:w-1/2 bg-slate-900 flex items-center justify-center min-h-[220px] md:min-h-0 overflow-hidden relative">
+        <img id="modal-img" src="" alt="Project Visual Preview" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Modal Info Details Column -->
+      <div class="md:w-1/2 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto">
+        <div class="space-y-4">
+          <h3 id="modal-title" class="text-2xl font-bold text-slate-800 dark:text-white">Project Title</h3>
+          
+          <!-- Technologies List Tags -->
+          <div class="space-y-2">
+            <h4 class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">Technologies</h4>
+            <div id="modal-tech" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="space-y-2">
+            <h4 class="text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">About Project</h4>
+            <p id="modal-desc" class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-light">Project description details goes here...</p>
+          </div>
+        </div>
+
+        <!-- Action Links -->
+        <div class="flex items-center gap-3 pt-6 border-t border-slate-200/50 dark:border-slate-800/80 mt-6">
+          <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn-ripple flex-1 py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-semibold text-sm shadow-md flex items-center justify-center gap-2">
+            <i class="fas fa-external-link-alt text-xs"></i> Live Demo
+          </a>
+          <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn-ripple px-5 py-3 rounded-xl glass border border-slate-300/40 dark:border-slate-800/80 hover:bg-slate-200/50 dark:hover:bg-slate-800/40 text-slate-700 dark:text-slate-300 font-semibold text-sm shadow-md flex items-center justify-center gap-2">
+            <i class="fab fa-github text-base"></i> Code
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       DYNAMIC FEEDBACK TOAST NOTIFICATION
+       ========================================== -->
+  <div id="toast" class="fixed bottom-5 right-5 px-6 py-4 rounded-xl shadow-2xl text-white font-medium bg-emerald-500/90 backdrop-blur-md border border-emerald-400/20 flex items-center transition-all duration-500 z-50 transform translate-y-12 opacity-0 pointer-events-none scale-90">
+    Notification messages
+  </div>
+
+
+  <!-- External Script Bundle -->
+  <script src="script.js"></script>
+</body>
+</html>
